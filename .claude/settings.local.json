@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(pip install *)",
+      "Bash(python3 -m pip install pygame)",
+      "Bash(pip3 install *)"
+    ]
+  }
+}
