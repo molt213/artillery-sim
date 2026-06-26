@@ -22,3 +22,4 @@ save.json
 # Runtime
 *.log
 *.zip
+.claude/
